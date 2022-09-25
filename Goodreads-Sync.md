@@ -95,6 +95,18 @@ For all books that are linked, once you click on the **Add to Shelf** button the
 
 Note that books that were not linked are effectively ignored – they are not uploaded to Goodreads, and any changes to rating/date read columns are discarded.
 
+## Update Reading Progress
+
+This feature assumes you use a calibre custom column to store your reading progress for a book. That column could either be a % read or current page # for a book. When you choose the **Update reading progress...** menu option, you are presented with a dialog that allows you to automatically place the selected book(s) on either the `currently-reading` or `read` shelf based on your progress column.
+
+In order to get this feature to work you must:
+- Create a custom column (of type integer) to hold your progress
+- Use the **Customize...** menu dialog to choose the custom column name in the `Reading progress column` dropdown
+- Configure the `Reading progress is percent read` checkbox as appropriate for the values you will put in this column.
+- Optionally you can also configure a `Review text column` if you are wanting to have that uploaded to Goodreads at the same time.
+
+Note that if you do not have your reading progress column configured correctly, or if you have no value in that column for the selected book then a value of -1 will show in the **Update reading progress** dialog in the progress column.
+
 ## Syncing from Shelves
 
 When you select the **Sync from shelf...** menu option, you will be presented with a list of one or more shelves to sync from. Note that for performance reasons you should limit your sync actions to the minimum shelves and shelf size possible – see the ‘Important note about bulk operations’ later in this document.
