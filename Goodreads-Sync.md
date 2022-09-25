@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The Goodreads plugin was designed to allow integration between the books that you manage in calibre and your reading list shelves that you maintain with your Goodreads.com account.
+The Goodreads Sync plugin was designed to allow integration between the books that you manage in calibre and your reading list shelves that you maintain with your Goodreads.com account.
 
 With this plugin you can:
 - Add books from calibre to a shelf in Goodreads, optionally applying actions such as setting custom column values, uploading a rating, date read or review columns.
