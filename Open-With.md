@@ -7,7 +7,7 @@ This plugin allows you to launch external applications for editing your books in
 
 Common uses are to allow editing a specific format of a book in an external editor (such as to edit an EPUB in Sigil), or to edit the cover of a book in an external graphics program to crop/resize it.
 
-## Customising the 'Open With' Menu
+## Customising the Menu
 
 Each row in the grid in the plugin configuration dialog represents a possible menu item to include in your menu. Depending on the operating system platform that you are running Calibre on you will see a different set of default applications included with the plugin for your convenience with default application installation paths.  Or you can add your own (or edit the existing ones) as required.
 
@@ -37,7 +37,7 @@ In addition there is a context menu available within the grid, offering these op
 | --------------------| ----------- |
 | Add image | Alternative way to add new images to the Calibre images repository for use by the plugin. Functionally equivalent to that in the dropdown image combo, except that if you add an image it will not change the image name selected in the dropdown values.
 | Open images folder | Allows direct access to the Calibre configuration folder for your custom images. If the folder does not yet exist you are prompted if you would like to create it. 
-| Import... | Allows importing of menu items from a `.owip` file, created using the **Export** menu item described below. >Can be used to import menu items created by other users, or your own if you use Export to back them up. All menu items imported will be inserted below the currently selected row, along with any images they require.
+| Import... | Allows importing of menu items from a `.owip` file, created using the **Export** menu item described below. Can be used to import menu items created by other users, or your own if you use Export to back them up. All menu items imported will be inserted below the currently selected row, along with any images they require.
 | Export... | Allows you to export the selected menu item(s) to a `.owip` file, which is actually a `.zip` file with a renamed extension. All data for those selected menu items entered will be stored in the `.owip` file along with any custom images you may have added. This feature could be used to share menu items with other users, or as an alternative way to backup your menu settings.
 
 ## Custom Image Folder Location
