@@ -1,4 +1,3 @@
-# Goodreads Sync Plugin Help
 [![MobileRead][mobileread-image]][mobileread-url]
 [![History][changelog-image]][changelog-url] 
 
