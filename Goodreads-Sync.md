@@ -165,7 +165,6 @@ If you want to add a display column in calibre for the Goodreads Id, do the foll
 | Column heading: | Goodreads | Suggested value only, you can customise
 | Column type: | `Column built from other columns` | Mandatory
 | Template: | `{identifiers:select(goodreads)}` | Mandatory
-| Sort/search column by | `Number` | Mandatory
 
 ### Linking using the Goodreads metadata download plugin
 
