@@ -108,7 +108,7 @@ This plugin is intended to help you identify covers or book metadata that may ne
 | Check missing comments | _Use this check to search for books missing comments_ | As above
 | Check missing languages | _Use this check to search for books missing languages_ | As above
 | Check missing cover | _Use this check to search for books missing a cover_ | As above
-| Check missing formats | _Use this check to search for books missing formats_ | 
+| Check missing formats | _Use this check to search for books missing formats_ | Add book formats if these are not intentionally empty book entries
 
 ## Search ePubs
 
