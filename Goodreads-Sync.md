@@ -157,7 +157,7 @@ If you want to add a display column in calibre for the Goodreads Id, do the foll
 
 ### Linking using the Goodreads metadata download plugin
 
-There is a metadata download plugin called Goodreads which you can use to download book metadata in the same way as the plugins that come with calibre such as Amazon. If you have used this plugin with a book, it will populate the goodreads identifier.
+There is a metadata download plugin called **Goodreads** which you can use to download book metadata in the same way as the plugins that come with calibre such as Amazon. If you have used this plugin with a book, it will populate the `goodreads` identifier for you.
 
 ### Linking using **Add to Shelf** / **Remove from Shelf** menus
 
