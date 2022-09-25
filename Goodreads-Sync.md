@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The Goodreads Sync plugin was designed to allow integration between the books that you manage in calibre and your reading list shelves that you maintain with your Goodreads.com account.
+The Goodreads Sync plugin was designed to allow integration between the books that you manage in calibre and your reading list shelves that you maintain with your [goodreads.com][goodreads-url] account.
 
 With this plugin you can:
 - Add books from calibre to a shelf in Goodreads, optionally applying actions such as setting custom column values, uploading a rating, date read or review columns.
@@ -13,7 +13,7 @@ With this plugin you can:
 
 ## Creating a User Profile
 
-Your first step if you have not already will be to setup an account with [goodreads.com](http://www.goodreads.com/). This plugin will work with multiple Goodreads accounts, so if you happen to share your PC with other users (and do not each have a separate logon) this is able to be supported by the plugin.
+Your first step if you have not already will be to setup an account with [goodreads.com][goodreads-url]. This plugin will work with multiple Goodreads accounts, so if you happen to share your PC with other users (and do not each have a separate logon) this is able to be supported by the plugin.
 
 Within the Goodreads plugin configuration dialog, you will initially be prompted for a name for your first account. If you have only a single account to setup, the name is irrelevant. If you have multiple, the name will appear in the submenus for certain actions.
 
@@ -202,3 +202,5 @@ If you do have genuine reasons for wanting a lot of books on your shelf and addi
 
 [changelog-image]: https://img.shields.io/badge/History-CHANGELOG-blue.svg
 [changelog-url]: https://github.com/kiwidude68/calibre_plugins/blob/main/goodreads_sync/CHANGELOG.md
+
+[goodreads-url]: https://www.goodreads.com/
