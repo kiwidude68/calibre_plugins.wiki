@@ -201,4 +201,4 @@ If you do have genuine reasons for wanting a lot of books on your shelf and addi
 [mobileread-url]: https://www.mobileread.com/forums/showthread.php?t=123281
 
 [changelog-image]: https://img.shields.io/badge/History-CHANGELOG-blue.svg
-[changelog-url]: CHANGELOG.md
+[changelog-url]: https://github.com/kiwidude68/calibre_plugins/blob/main/goodreads_sync/CHANGELOG.md
