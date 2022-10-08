@@ -192,7 +192,7 @@ If that fails, the user has the ability from the sync preview dialog using Searc
 
 Of course it is possible that you have no matching book when you attempt to sync from a Goodreads shelf. For instance you sync with your `read` shelf in which contains paperbacks you do not have calibre records for. A right-click option of **Add empty book** is available from the sync preview dialog to handle this situation.  Once you click **Sync now** a record for each book you have flagged with that action is created in calibre, linked to the corresponding Goodreads book and sync actions can be applied as per normal.
 
-## Important Note About Bulk Operations
+## Bulk Operations
 
 Goodreads have a Terms & Conditions associated with their API that this plugin is dependent upon. The T&C place a very strict limit on the throughput of calls being made. The more successful this plugin is and the more users that perform actions like adding to shelves etc, the greater the risk of the plugin being banned.
 
