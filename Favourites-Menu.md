@@ -30,7 +30,7 @@ From this dialog you can:
 - Rename menu items to differ from their calibre defaults (e.g. for translations)
 - Add separator items to visually appear between menu items.
 
-## Notes for other plugin developers
+## Notes for plugin developers
 
 ### Plugins that rebuild their menus
 
@@ -40,7 +40,7 @@ The pattern for this is that your `InterfaceAction` class should have a `.menu` 
 
 When the Favourites Menu plugin is asked to dropdown will iterate through all of the child plugins it is being asked to display items for and (once per plugin) emit the `iaction.menu.aboutToShow` signal for any plugins that have such a `.menu` property.
 
-### Plugins that change their menu item names
+### Plugins that rename their menus
 
 If your plugin changes the name of a child item dynamically this can cause a problem for the Favourites Menu plugin (as it uses the text name displayed by a plugin as part of the "key" identifying a menu item). 
 
