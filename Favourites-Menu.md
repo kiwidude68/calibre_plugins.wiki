@@ -34,11 +34,17 @@ From this dialog you can:
 
 ### Plugins that rebuild their menus
 
-Favourites Menu supports a plugin with its menus being rebuilt every time it is displayed (such as to enable/disable items based on the current state of calibre). The pattern for this is that your `InterfaceAction` class should have a `.menu` property representing the `QMenu`, and you will ordinarily have code hooked to the aboutToShow signal. When the Favourites Menu plugin is asked to dropdown will iterate through all of the child plugins it is being asked to display items for and (once per plugin) emit the `iaction.menu.aboutToShow` signal for any plugins that have such a `.menu` property.
+Favourites Menu supports a plugin with its menus being rebuilt every time it is displayed (such as to enable/disable items based on the current state of calibre). 
+
+The pattern for this is that your `InterfaceAction` class should have a `.menu` property representing the `QMenu`, and you will ordinarily have code hooked to the aboutToShow signal. 
+
+When the Favourites Menu plugin is asked to dropdown will iterate through all of the child plugins it is being asked to display items for and (once per plugin) emit the `iaction.menu.aboutToShow` signal for any plugins that have such a `.menu` property.
 
 ### Plugins that change their menu item names
 
-- If your plugin changes the name of a child item dynamically this can cause a problem for the Favourites Menu plugin (as it uses the text name displayed by a plugin as part of the "key" identifying a menu item). For instance the **Reading List** plugin includes a count of the items in a child list for some of its actions. To ensure such menu items can be supported by the Reading List plugin, you should simply assign a constant identifying name for the menu item to a `.favourites_menu_unique_name` property on your qaction at the time you create it. The Favourites Menu plugin will look for such a property being present and use that in preference to the current text name if it is present.
+If your plugin changes the name of a child item dynamically this can cause a problem for the Favourites Menu plugin (as it uses the text name displayed by a plugin as part of the "key" identifying a menu item). 
+
+For instance the **Reading List** plugin includes a count of the items in a child list for some of its actions. To ensure such menu items can be supported by the Reading List plugin, you should simply assign a constant identifying name for the menu item to a `.favourites_menu_unique_name` property on your qaction at the time you create it. The Favourites Menu plugin will look for such a property being present and use that in preference to the current text name if it is present.
 
 ## Donations
 
