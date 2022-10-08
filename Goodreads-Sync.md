@@ -68,7 +68,7 @@ Use the Add `+` and Remove `-` buttons to add/remove actions to your list.
 | Review text | Choose the calibre column to contain review text metadata.
 | Reading progress | Choose the calibre column to contain % read or last page read.
 
-## Synchronise Rating, Date Read and/or Review Text Columns
+### Synchronise Rating, Date Read and/or Review Text Columns
 
 For each shelf (though most likely this would only apply to your read shelf or similar) you can specify whether to:
 
@@ -83,7 +83,9 @@ To enable this functionality you must do three things:
 - Choose the appropriate column names in the **Customize plugin...** dialog for `Rating` column, `Date read` column and/or `Review text` column in the **Synchronisable Custom Columns** section.
 - On one or more shelves, edit the **Shelf Add** or **Sync** actions (as appropriate) to tick the relevant checkbox(s) specifying `rating`, `date read` and/or `review text` should be synced.
 
-## Adding Books to Shelves
+## Sync Features
+
+### Adding Books to Shelves
 
 When you select one or more books in calibre and choose the **Add to shelf...** menu option, the dialog that appears allows you to choose one or more Goodreads shelves to add your book to. You can filter the list of shelves to just those marked as Active according to how you enabled them on the **Configure plugin** dialog. You cannot select multiple exclusive shelves, because by their nature it is not possible for a book to appear on more than one exclusive shelf at once.
 
@@ -95,7 +97,7 @@ For all books that are linked, once you click on the **Add to Shelf** button the
 
 Note that books that were not linked are effectively ignored – they are not uploaded to Goodreads, and any changes to rating/date read columns are discarded.
 
-## Update Reading Progress
+### Update Reading Progress
 
 This feature assumes you use a calibre custom column to store your reading progress for a book. That column could either be a % read or current page # for a book. When you choose the **Update reading progress...** menu option, you are presented with a dialog that allows you to automatically place the selected book(s) on either the `currently-reading` or `read` shelf based on your progress column.
 
@@ -107,7 +109,7 @@ In order to get this feature to work you must:
 
 Note that if you do not have your reading progress column configured correctly, or if you have no value in that column for the selected book then a value of -1 will show in the **Update reading progress** dialog in the progress column.
 
-## Syncing from Shelves
+### Syncing from Shelves
 
 When you select the **Sync from shelf...** menu option, you will be presented with a list of one or more shelves to sync from. Note that for performance reasons you should limit your sync actions to the minimum shelves and shelf size possible – see the ‘Important note about bulk operations’ later in this document.
 
@@ -119,7 +121,7 @@ The bottom part of this dialog reminds you what action(s) will take place when y
 
 Clicking on the **Sync Now** button will for all linked books apply the specified actions to your columns, as well as updating the rating and date read columns if configured.
 
-## Download Tags from Goodreads Shelves
+### Download Tags from Goodreads Shelves
 
 An alternate way of tagging your books is to use the **Download tags from shelves** menu option. Say for instance you have a series of shelves representing genres like `science-fiction`, `romance`, `adventure` etc. Rather than setting up a sync action for each shelf to set the appropriate tag for the books on it, you can instead select your linked books and have tags applied based on the shelves they are on. This feature is only available for books you have linked to Goodreads that are on one or more of your shelves.
 
@@ -131,7 +133,7 @@ Note also that there is a difference in behaviour between choosing the target co
 
 If however you set your target column to be a custom column such as a `#genre` column, then the plugin assumes that column is dedicated for this purpose. So it will always erase values from the custom column and overwrite with the new shelf values each time you use this feature. Hence a custom column is the best choice for use with this feature.
 
-## Upload Tags as Goodreads Shelves
+### Upload Tags as Goodreads Shelves
 
 It is possible to add books to shelves in Goodreads based on the tags you have applied to them. This feature uses the exact same mappings and column specified for the **Download tags from shelves** option above. This may offer a more convenient alternative to repeatedly filtering your search results to just select the rows of a specific genre to then add to your genre specific shelf using the **Add to shelf** menu option.
 
@@ -207,6 +209,16 @@ If you do have genuine reasons for wanting a lot of books on your shelf and addi
 - Goodreads have a limitation on the data they can expose via their search API. So when you choose a menu option to search for a Goodreads book to link to for a title/author search you will sometimes have no results coming back, yet the book will be found when you click on the button to search via the website.
 - Historically, Goodreads have had a bug in their API which prevents this plugin from reading the contents of a shelf if it contains some particular books. I have raised this as an issue on the Goodreads bug forums [here](http://www.goodreads.com/topic/show/496121-badly-formed-xml-in-response-from-list-xml) and their subsequent fix appears to be working. Any books which cause this error that are on your shelf will not appear for display with this plugin. This symptom can also happen if Goodreads happen to have their website down for maintenance.
 - If your title/author/isbn data in calibre is incorrect at the time you link, and you later correct it in calibre, you will still be linked to the “wrong” book in Goodreads. If this situation occurs, choose the **Goodreads -> Link to Goodreads** menu option to create a new link for the correct book once you have edited your metadata.
+
+## Donations
+
+If you enjoy my calibre plugins or extensions, please feel free to show your appreciation!
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)][donate-url]
+
+[paypal.me/kiwicalibre][donate-url]
+
+[donate-url]: https://www.paypalme/kiwicalibre
 
 [mobileread-image]: https://img.shields.io/badge/MobileRead-Plugin%20Thread-blue?logo=data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAQAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAns32/zqT5v8SeeD/Enng/xJ54P8SeeD/LYvl/3+78v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZazv/xJ54P8SeeD/Enng/zqT5v9Jm+n/HoLi/xJ54P8SeeD/OpPm/wAAAAAAAAAAAAAAAAAAAAAAAAAAzub7/xJ54P8SeeD/Enng/4/D9P/p6en/0tLS/8Tc8P8SeeD/Enng/xJ54P+Pw/T/AAAAAAAAAAAAAAAAAAAAAL3e+v8SeeD/Enng/xJ54P+93vr/Wlpa/zc3N/8AAAAAEnng/xJ54P8SeeD/f7vy/wAAAAAAAAAAAAAAAAAAAAAAAAAAHoLi/xJ54P8SeeD/T3+r/yQkJP9+jpz/Zazv/xJ54P8SeeD/Enng/73e+v8AAAAAAAAAAAAAAAAAAAAAz8Kt/66uof+Gj4L/ho+C/5SKb/+Vh2j/ho+C/4aPgv+Gj4L/ho+C/5OVgv+6qYP/yryi/wAAAAAAAAAAp5BW/6eQVv+nkFb/p5BW/6eQVv+nkFb/p5BW/6eQVv+nkFb/p5BW/6eQVv+nkFb/p5BW/6eQVv8AAAAA6ePb46eQVv+nkFb/p5BW/6eQVv+nkFb/xLWY/8/Crf/Pwq3/vq6N/7qogv+6qIL/uqiC/7qogv+nkFb/5uDW/+bg1v+nkFb/p5BW/6eQVv+nkFb/p5BW/+zn4f///////////8zMzP92dnb/VFRU/9nZ2f//////taJ5/8/Crf/m4Nb/p5BW/6eQVv+nkFb/p5BW/6eQVv/m4Nb////////////MzMz/k5OT/8zMzP/z8/P//////8S1mP/EtZj/5uDW/6eQVv+nkFb/p5BW/6eQVv+nkFb/oZ6Z/5OTk//m5ub/////////////////8/Pz/3Z2dv9xcHD/j4h7/9rRwf+nkFb/p5BW/6eQVv+nkFb/VVNP/8zMzP/z8/P/dnZ2/9nZ2f///////////5OTk//z8/P//////3Rxa//Pwq3/p5BW/6eQVv+nkFb/p5BW/2FgYP///////////76+vv/MzMz///////////+ioqL/oqKi/76+vv91b2X/z8Kt/6eQVv+nkFb/p5BW/6eQVv+JfWX/bGtq/4WFhf+FhYX//////////////////////76+vv++vr7/taJ5/8/Crf+nkFb/p5BW/6eQVv+nkFb/p5BW/8m7ov//////+Pb1/+bg1v/g2Mz/z8Kt/8/Crf+6qIL/uqiC/6eQVv/m4Nb/uqmD/7qpg/+nkFb/p5BW/6eQVv+nkFb/rZZh/7qpg/+/r43/z8Kt/8/Crf/m4NYd5uDWVQAAAAAAAAAA8A8AAOAHAADAAwAAwEMAAOADAADAAQAAgAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAA==
 [mobileread-url]: https://www.mobileread.com/forums/showthread.php?t=123281
