@@ -45,4 +45,4 @@ If you enjoy my calibre plugins or extensions, please feel free to show your app
 [mobileread-url]: https://www.mobileread.com/forums/showthread.php?t=132508
 
 [changelog-image]: https://img.shields.io/badge/History-CHANGELOG-blue.svg
-[changelog-url]: [CHANGELOG.md](https://github.com/kiwidude68/calibre_plugins/blob/main/barnes_noble/CHANGELOG.md)
+[changelog-url]: https://github.com/kiwidude68/calibre_plugins/blob/main/barnes_noble/CHANGELOG.md
