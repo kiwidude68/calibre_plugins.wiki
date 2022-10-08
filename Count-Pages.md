@@ -36,7 +36,7 @@ Access the configuration dialog via either of:
 
 ![Configuration Statistics Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/count_pages/.docs/configuration-statistics.png)
 
-### Statistics Tab -> Page count options
+### Page count options
 
 | Option  | Description |
 | --------| ----------- |
@@ -44,14 +44,14 @@ Access the configuration dialog via either of:
 | Algorithm | **Paragraphs (APNX Accurate)** - Estimates based on the # of paragraphs in the book.<br>**E-Book Viewer (calibre)** - Estimates using same code as calibre ebook viewer<br>**Adobe Digital Editions** - Estimates using same alorithm as Adobe software<br>**Custom (Chars per page)** - Estimates based on user definable # characters per page
 | Chars per page | Only applies if you have chosen the **Custom *Chars per page)** option above.
 
-### Statistics Tab -> Word count options
+### Word count options
 
 | Option  | Description |
 | --------| ----------- |
 | Custom column | Choose which custom column will store your word count data if any.
 | Use ICU Algorithm | If unchecked, uses simple approach to counting words.<br>If checked, uses more complex algorithm that should also work better with non-English languages.
 
-### Statistics Tab -> Readability options
+### Readability options
 
 | Option  | Description |
 | --------| ----------- |
@@ -61,7 +61,7 @@ Access the configuration dialog via either of:
 
 ![Configuration Other Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/count_pages/.docs/configuration-other.png)
 
-### Other Tab -> Download options
+### Download options
 
 | Option  | Description |
 | --------| ----------- |
@@ -69,7 +69,7 @@ Access the configuration dialog via either of:
 | Show download from all sources menu item | Enable if you want a menu item to hit all matching identifier websites enabled.
 | Try to download from each source | If unchecked, downloading is stopped after first source has a page count.<br>If checked, all sources are tried for a page count.
 
-### Other Tab -> Other options
+### Other options
 
 | Option  | Description |
 | --------| ----------- |
