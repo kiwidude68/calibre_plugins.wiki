@@ -147,7 +147,7 @@ To use this feature, you should perform the following steps:
 4. Ensure your books have been linked to Goodreads, either from being previously added to a shelf (or synced) or using the **Link to Goodreads** option.
 5. Select the books and use the **Linked Book -> Upload tags as shelves** menu option.
 
-## Linking calibre Books to Goodreads Books
+## Linking to Goodreads Books
 
 The biggest challenge for this plugin is identifying the matching book between the record stored in calibre and that stored in Goodreads. While many books have an ISBN which can be useful, not all do, or it may not as yet have been populated in calibre. In addition, many of the programming API calls that Goodreads supply rely on using their own Goodreads id.
 
