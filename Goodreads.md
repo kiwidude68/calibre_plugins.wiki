@@ -34,7 +34,7 @@ The **Metadata fields to download** section is common to all metadata download p
 | Get rating count into grrating identifier | Optionally create a `grrating` identifier containing a more precise rating.<br>e.g. `grrating:3.78` which can be bound to a custom column.<br>By default this feature is unchecked.
 | Get # votes into grvotes identifier | Optionally create a `grvotes` identifier containing rating votes.<br>e.g. `grvotes:12345` which can be bound to a custom column.<br>By default this feature is unchecked.
 
-## Displaying Goodreads Rating / #Votes in Custom Columns
+## Displaying Custom Columns
 
 By default calibre rounds up a rating to display it as a number of stars. However some users want something more detailed - there can be a perceived difference between 3.6 and 4.4, but calibre will display both as 4 stars. 
 
