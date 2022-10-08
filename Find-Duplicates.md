@@ -57,15 +57,15 @@ Access the configuration dialog via either of:
 
 ## Find Book Duplicates
 
-![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-duplicates.png)
+![Find Book Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-duplicates.png)
 
 ## Find Library Duplicates
 
-![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-duplicates.png)
+![Find Library Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-duplicates.png)
 
 ## Find Metadata Variations
 
-![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-metadata-variations.png)
+![Find Metadata Variations Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-metadata-variations.png)
 
 ## Donations
 
