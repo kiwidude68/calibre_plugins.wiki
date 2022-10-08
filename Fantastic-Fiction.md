@@ -28,7 +28,7 @@ The **Metadata fields to download** section is common to all metadata download p
 | Option  |Description |
 | ------| ----------- |
 | If genre found in comments | This website sometimes includes genres at the bottom of the book description.<br>Choose an option from:<br>- **Discard genre from comments**<br>- **Move genre into tags column**<br>- **Keep genre in comments** |
-| Reduce header sizes in comments | Sometimes the website descriptions include overside `<h1>`, `<h2>` or `<h3>` tags<br>Check this option to replace all of those with `<h4>`. |
+| Reduce header sizes in comments | Some description pages include `<h1>`, `<h2>` or `<h3>` tags.<br>These are oversized for the calibre book details pane.<br>Check this option to replace all of those with `<h4>`. |
 | Use published date from oldest edition | The default behavior will use the latest edition published date.<br>Check this option to use the earliest date from all editions. |
 
 ## Donations
