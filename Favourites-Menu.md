@@ -24,6 +24,12 @@ Access the configuration dialog via either of:
 
 ![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/favourites_menu/.docs/configuration.png)
 
+From this dialog you can:
+- Check or uncheck menu items in the left pane to add/remove them to your menu
+- Use the up/down arrow buttons to change order
+- Rename menu items to differ from their calibre defaults (e.g. for translations)
+- Add separator items to visually appear between menu items.
+
 ## Notes for other plugin developers
 
 - Favourites Menu supports a plugin with its menus being rebuilt every time it is displayed (such as to enable/disable items based on the current state of calibre). The pattern for this is that your `InterfaceAction` class should have a `.menu` property representing the `QMenu`, and you will ordinarily have code hooked to the aboutToShow signal. When the Favourites Menu plugin is asked to dropdown will iterate through all of the child plugins it is being asked to display items for and (once per plugin) emit the `iaction.menu.aboutToShow` signal for any plugins that have such a `.menu` property.
