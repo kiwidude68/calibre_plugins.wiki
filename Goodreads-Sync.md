@@ -21,7 +21,7 @@ Next, click on the **Authorize Plugin with Goodreads** button. This will launch 
 
 Finally back in calibre confirm the dialog question being asked. If everything has been successful, a list of your Goodreads shelves will be displayed.
 
-## Goodreads Shelf Configuration
+## Configuration
 
 The list of shelves and book counts displayed on the configuration dialog reflect those available the last time the list was refreshed. To update this list, click on the **Refresh** button located to the right. This will update the counts of books on each shelf, and add/remove any custom shelves you have created in Goodreads.
 
