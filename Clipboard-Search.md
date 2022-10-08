@@ -9,7 +9,7 @@ I mostly use it when browsing the web and spot an author or title that I want to
 
 It can also be handy when resolving duplicates within Calibre as you can select the title of the book and do `Ctrl+C`, `Ctrl+S` to execute a search on it (the Calibre built-in "Similar search" option does not include titles as an option). Likewise it can also offer a fast way to help find authors that differ in minor ways such as spaces between initials, names reversed etc.
 
-> The **Calibre Search** web browser extensions for Chrome and Firefox based browsers I developed has since superceded my personal usage. For more information, see the [Calibre Search FAQ](https://github.com/kiwidude68/calibre-search-app/wiki/Calibre-Search-FAQ). 
+> The **Calibre Search** web browser extensions for Chrome and Firefox based browsers I developed have replaced my personal usage of this plugin. For more information, see the [Calibre Search FAQ](https://github.com/kiwidude68/calibre-search-app/wiki/Calibre-Search-FAQ). 
 
 ## Main Features
 
