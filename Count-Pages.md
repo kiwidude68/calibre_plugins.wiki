@@ -19,14 +19,14 @@ You can optionally calculate a variety of readability statistics such as [Flesch
 
 ## Main Features
 
-- Estimate a page count of books to a custom column (except for `PDF`, which is read directly from the info) using one of four algorithms.
-- Alternatively download a page count from the Goodreads.com website into a custom column
-- Compute a word count to a custom column
-- Compute readability statistics for Flesch Reading level, Flesch-Kincaid Grade level and Gunning Fog index into custom column(s)
-- Configure different column(s)/algorithm per calibre library
-- Configure whether the default for clicking on the toolbar button is to use an estimated page count or a downloaded page count.
-- Optionally configure whether to only overwrite counts if you don't already have one
-- Optional keyboard shortcuts
+- Estimate a page count of books to a custom column using one of four algorithms.
+- Alternatively download a page count from a website such as Goodreads.
+- Compute a word count into a custom column
+- Compute readability statistics for Flesch Reading level, Flesch-Kincaid Grade level and Gunning Fog index
+- Configure different column(s)/algorithms per calibre library.
+- Configure the default toolbar button clicks to use an estimated or downloaded page count.
+- Configure whether to only overwrite counts if you don't already have one for that book.
+- Optional keyboard shortcuts.
 
 ## Configuration
 
