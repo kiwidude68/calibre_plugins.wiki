@@ -50,17 +50,17 @@ Access the configuration dialog via:
 
 ![Predefined Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/predefined-tab.png)
 
-### Step 1: Web Page Tab
+### Step 1: Clipboard Tab
 
-![Web Page Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/clipboard.png)
+![Web Page Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/clipboard-tab.png)
 
 ### Step 1: CSV File Tab
 
-![CSV File Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/csv.png)
+![CSV File Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/csv-tab.png)
 
 ### Step 1: Web Page Tab
 
-![Web Page Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/web-page.png)
+![Web Page Tab](https://github.com/kiwidude68/calibre_plugins/raw/main/import_list/.docs/web-page-tab.png)
 
 ### Step 2: Match Books
 
