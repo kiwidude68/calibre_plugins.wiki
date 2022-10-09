@@ -20,6 +20,7 @@ Common uses are to allow editing a specific format of a book in an external edit
 
 Access the configuration dialog via:
 - Preferences -> Plugins -> User interface action -> Open With -> Customize plugin
+- Open With -> Customize...
 
 ![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/open_with/.docs/configuration.png)
 
