@@ -5,7 +5,9 @@
 
 This plugin will determine a number of pages and/or words in a book and store the result in custom column(s). In addition to just general library browsing usage, Kindle users can generate APNX files using the value from a pages custom column. So when you send an ebook to your Kindle device from calibre, you will have page numbering available similar to that when loading Amazon books which offer this feature.
 
-You have two overriding methods of determining page count with this plugin.
+![Count Pages Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/count_pages/.docs/menu.png)
+
+You have two methods of determining page count with this plugin.
 
 The first approach is estimation based on the book content. It requires you either have an `epub` format or a format that is convertible to `epub`. For comics (`cbr` or `cbz`) it will count the images inside. The format used if your book has multiple is chosen based on your Preferred Input Format order, that you set in Preferences -> Behavior.
 
