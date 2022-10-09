@@ -58,6 +58,8 @@ You can download the rating count/votes into the identifiers for a book using th
 
 ### Adding a Goodreads Rating column
 
+![grrating Column](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads/.docs/grrating-column.png)
+
 - **Preferences -> Interface -> Add your own columns**
 - Click on `+` button then set at least the following
 
@@ -70,6 +72,8 @@ You can download the rating count/votes into the identifiers for a book using th
 | Sort/search column by | `Number` | Mandatory
 
 ### Adding a Goodreads Votes column
+
+![grvotes Column](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads/.docs/grvotes-column.png)
 
 - **Preferences -> Interface -> Add your own columns**
 - Click on `+` button then set at least the following:
