@@ -5,6 +5,92 @@
 
 This plugin is intended to help you identify covers or book metadata that may need editing in your library that the normal calibre search criteria cannot identify, or is more conveniently accessible. It also offers a battery of ePub quality checks to help you identify ePubs that may warrant further attention to remove cruft files, reconvert etc. You can also search across your ePubs for ad hoc criteria to find text or specifically named items using regular expressions.
 
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quality_check/.docs/menu.png)
+
+## Main Features
+
+- Find ePub formats that have one, multiple, legacy or no jackets. Legacy jackets are from calibre conversions prior to 0.6.50 which will result in duplicated jackets if you convert again.
+- Find ePub formats that are invalid due to a missing container.xml file
+- Find ePub formats with invalid namespaces specified in the container or opf manifest
+- Find ePub formats that have non dc: namespace elements in the manifest
+- Find ePub formats that have files listed in the .opf manifest that are not in the ePub file
+- Find ePub formats that have files in the ePub that are not included in the .opf manifest
+- Find ePub formats that have CSS files in the ePub manifest that are not used from the html content
+- Find ePub formats that have unused image files that can be safely deleted
+- Find ePub formats that have iTunes plist or artwork files from viewing the ePub in iTunes
+- Find ePub formats that have calibre bookmarks files from the calibre ebook viewer
+- Find ePub formats that have OS artifacts like .DS_Store or Thumbs.db
+- Find ePub formats that have an NCX TOC that is hierarchical
+- Find ePub formats that have an NCX TOC with < 3 entries
+- Find ePub formats that have an NCX TOC with broken link entries
+- Find ePub formats that have broken &lt;guide&gt; references in the manifest
+- Find ePub formats that have html files larger than 260KB requiring splitting
+- Find ePub formats that have DRM
+- Find ePub formats that have Adobe DRM &lt;meta&gt; tags
+- Find ePub formats that have or do not have a cover that is replaceable when exporting from calibre
+- Find ePub formats that have or do not have SVG covers created by calibre
+- Find ePub formats that have or have not been converted using calibre
+- Find ePub formats that have &lt;address&gt; smart tags which corrupt readability
+- Find ePub formats that have embedded fonts
+- Find ePub formats that have @font-face declarations in CSS or html files
+- Find ePub formats that have Adobe .xpgt files with margins specified
+- Find ePub formats that have Adobe inline .xpgt links in the html files
+- Find ePub formats that have are left or unjustified i.e. no CSS file containing text-align:justify
+- Find ePub formats that have book margins different to your calibre defaults
+- Find ePub formats that have no book margins defined
+- Find ePub formats that have inline margins defined on the content files
+- Find ePub formats that have javascript files or &lt;script&gt; blocks
+- Find ePub formats that have unsmartened punctuation
+- Search the contents of ePub formats for ad hoc regular expressions of your own
+- Find Mobi/AZW/AZW3 formats that will not show in the documents folder on an Amazon Fire due to cdetype or ASIN missing/incorrect (with a Fix option below).
+- Find Mobi/AZW/AZW3 formats that have their Facebook/Twitter sharing disable on an Amazon Fire (with a Fix option below)
+- Find Mobi/AZW/AZW3 formats that have publisher imposed limits on the amount of text that can be placed in clipping notes when read on a Kindle.
+- Find books that have covers based on a choice of criteria such as file size or dimensions
+- Find books with an invalid title sort
+- Find books with an invalid author sort
+- Find books with an invalid ISBN
+- Find books with an invalid pubdate (equal to date timestamp)
+- Find books with a duplicate ISBN
+- Find books with a duplicate series
+- Find books with a series gap
+- Find books with a series numbering that does not match the published date
+- Find books with more than a specified number of tags
+- Find books with comments that have HTML style tags embedded like bold or italic
+- Find books with comments that have no HTML tags at all
+- Find books with commas in the author (useful if your author is FN LN)
+- Find books with no commas in the author (useful if your author is LN, FN)
+- Find books with authors that are all upper or all lower case
+- Find books with authors that contain non-alphabetic characters like incorrect separators or cruft
+- Find books with authors that contain non-ascii characters of accents/diacritics
+- Find books with authors that have initials in a different punctuation to your preference
+- Find books with titles that have possible series info like hyphens/numerics
+- Find books with titles that do not appear to be a valid title case
+- Search for books missing metadata, such as titles, authors, isbn, pubdate, publisher, tags, rating, comments, languages, cover or formats.
+- Change the search scope to either search your entire library (respecting search restrictions) or only your selected book(s).
+- Swap author names for the selected book(s) between FN LN and LN, FN order or vice versa
+- Fix author initials for selected books to your preferred naming format
+- Rename author names for selected books to replace non-ascii characters
+- Find and fix the file sizes stored for a book format (useful if you edit books outside of calibre)
+- Find and fix folder/file paths that are missing commas for inconsistencies within a library for books added after calibre 0.8.35
+- Cleanup orphaned opf/jpg files/folders resulting from using Save to Disk followed by Remove from device. Do NOT ever run this against a calibre library folder, it is intended for external save to disk/device folders only.
+- Fix Mobi/AZW/AZW3 files for a Kindle Fire to insert an ASIN and set the correct cdetype in the internal data to enable sharing and appear in the correct folder
+- Ability to add books to an exclusion list for a particular quality check, if you intentionally want to exempt them. You can view and edit your exclusion lists.
+- Customise the menus to hide items not of interest
+
+## Configuration
+
+Access the configuration dialog via:
+- Preferences -> Plugins -> User interface action -> Quality Check -> Customize plugin
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quality_check/.docs/configuration.png)
+
+| Option  | Description |
+| --------| ----------- |
+| Maximum tags | For the "Check excess tags" check, how many tags maximum to allow.
+| Exclude tags | For the "Check excess tags" check, ignore these tags when counting how many a book has.
+| Author initials format | For author related checks/fixes, specify your desired initial format/spacing.
+| Visible Menus | Control which menu options to appear in the plugin main menu.
+
 ## Cover Quality Checks
 
 | Check | What it does | How to fix |
@@ -127,6 +213,22 @@ This plugin is intended to help you identify covers or book metadata that may ne
 | Check and fix folder paths | In calibre 0.8.35 the naming strategy for book filename and author folders was changed to allow commas. New books added to your library since then have this new naming convention, however older books  still exist with underscores, resulting in a greater number of author folders than should be required.  For users who have legitimate reasons to examine the library folders this may not be desirable.<br><br>_Use this action as a one off exercise to ensure all your author folders and file names are renamed as required to the new naming standard._ | 
 | Cleanup .opf files/folders | If you use the save to disk feature for your device, and then remove books, you may find you have orphaned cover `.jpg` and metadata `.opf` files in that folder structure. This can build up over time with undesirable effect. It is intentional by calibre to not remove these files as a conservative approach to only removing the actual book format.<br><br>Note that you should never run this feature against a calibre library, because "Empty Book" entries fall into this exact criteria, and would result in those being removed and your database being out of sync.<br><br>_Use this cleanup to remove all `.opf` or `.jpg` files where they are the only files in that folder. If after removal the folder is now empty, it is removed as well._ | 
 | Fix ASIN for Kindle Fire | To correctly locate and share your books on a Kindle Fire an ASIN and cdeType header must be correctly set inside the MOBI/AZW/AZW3 file. To avoid doing a calibre conversion (which risks altering the appearance of your ebook) you can use this option instead. First it will check your identifiers associated with the book in order of `asin`, `amazon` and then any regional variations like `amazon_uk`. You should set one of these to the ASIN of the ebook edition from Amazon if you wish to enable Facebook/Twitter sharing. If no ASIN is found, this plugin will generate a random id.<br><br>This ASIN is then inserted inside the MOBI header at `EXTH 113` and `504`, as well as setting the `cdetype` at `EXTH 501` to `EBOK` so your book will appear in the correct folder on your Kindle Fire. | 
+
+## Other Features
+
+### Search ePubs
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quality_check/.docs/search-epubs.png)
+
+### Exclude from Checks
+
+If you know specific book(s) will "fail" a particular check and you want to treat them as an exemption you can exclude them from a check. For example perhpas an author's name does not meet your desired convention but in this one case you want all their books to not repeatedly get flagged for it.
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quality_check/.docs/exclude-check.png)
+
+If you want to view what exclusions are in place for a particular check, you can use the **View exclusions...** menu option.
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quality_check/.docs/view-excluded.png)
 
 ## Donations
 
