@@ -16,7 +16,7 @@ This plugin can be seen as a companion to the **Quality Check** plugin which pro
 Access the configuration dialog via:
 - Preferences -> Plugins -> User interface action -> Modify ePub -> Customize plugin
 
-![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/extract_isbn/.docs/configuration.png)
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/modify_epub/.docs/configuration.png)
 
 | Option  | Description |
 | --------| ----------- |
