@@ -7,7 +7,7 @@ Users will often have books in their collection for which there is no official c
 
 This plugin offers an enhanced alternative that allows you to select from your own choice of cover images and a wide range of layout/appearance options.
 
-![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/generate_cover/.docs/demo-tab.png)
+![Demo](https://github.com/kiwidude68/calibre_plugins/raw/main/generate_cover/.docs/demo.png)
 
 ## Main Features
 
