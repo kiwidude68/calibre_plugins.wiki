@@ -13,7 +13,7 @@ This wizard-based plugin allows you to match existing or create empty books in c
 
 - Import lists of books from Clipboard, CSV files or websites.
 - Choose from over 100 predefined websites and/or add your own configurations.
-- Import into standardfields, identifiers or custom columns
+- Import into standard fields, identifiers or custom columns
 - Option to update metadata of existing books
 - Predefined websites can be viewed as a list or grouped by category
 - Websites can be directly opened in a web browser
@@ -21,7 +21,8 @@ This wizard-based plugin allows you to match existing or create empty books in c
 - Customise clipboard imports with regular expressions (common examples available on a dropdown)
 - Customise CSV imports to define the numbered column and other options such as delimiters.
 - Customise website imports using XPath expressions, with highlighting available to show matches.
-- Website URLs support template expressions to allow automatic substitution of values such as dates. For an example look at the Goodreads Popular This Month/Year settings.
+- Website URLs support template expressions to allow automatic substitution of values such as dates. 
+    - For an example look at the Goodreads Popular This Month/Year settings.
 - Automatically match books in your library using a progression of identical/similar/fuzzy matching algorithms
 - User can manually search/refine matches, create empty books, remove books from the list etc.
 - Optionally put the resulting matched books into a list for use with the Reading List plugin, or just display on screen
