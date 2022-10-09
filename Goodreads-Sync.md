@@ -11,6 +11,23 @@ With this plugin you can:
 - View your shelves or the details of a book on the Goodreads website from calibre
 - Build a tags column on your books based on which of your Goodreads shelves they are on. Alternatively add books to Goodreads shelves based on a tags column.
 
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/menu.png)
+
+## Main Features
+
+- Add or remove books to one or more Goodreads shelves from a selection within Calibre
+- Syncing the contents from one or more Goodreads shelves into Calibre, performing customisable actions for each shelf
+- Configure actions to be performed for when adding books to a shelf or syncing from Goodreads, such as updating tags, custom columns.
+- You can also synchronise your rating, date read and or review text custom column with your Goodreads review.
+- Ability to download tags for your books based on the shelves they are on. You can customise which Calibre tags if any each shelf name will map to and use a custom genre column instead of tags if desired.
+- Ability to upload to shelves for your books based on the tags they have been given. Applies the to the same Calibre column and shelf mappings as for the download tags feature above.
+- Link your Calibre books to a Goodreads equivalent giving you right-click access to reviews or other information for that book
+- Ability to switch editions for a linked Goodreads book
+- Ability to create Empty Books in Calibre for books you sync from a Goodreads shelf
+- Optionally update the ISBN in Calibre to match the edition on your Goodreads shelf
+- Supports multiple Goodreads user accounts if required for users sharing a single operating system account
+- Help file web page available from the configuration dialog or plugin menu
+
 ## Creating a User Profile
 
 Your first step if you have not already will be to setup an account with [goodreads.com][goodreads-url]. This plugin will work with multiple Goodreads accounts, so if you happen to share your PC with other users (and do not each have a separate logon) this is able to be supported by the plugin.
@@ -23,7 +40,15 @@ Finally back in calibre confirm the dialog question being asked. If everything h
 
 ## Configuration
 
+Access the configuration dialog via:
+- Preferences -> Plugins -> User interface action -> Goodreads -> Customize plugin
+- Goodreads -> Customize plugin...
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/configuration.png)
+
 The list of shelves and book counts displayed on the configuration dialog reflect those available the last time the list was refreshed. To update this list, click on the **Refresh** button located to the right. This will update the counts of books on each shelf, and add/remove any custom shelves you have created in Goodreads.
+
+![Create Shelf Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/configuration-shelf-create.png)
 
 Note that refreshing your shelves list will not result in you losing any sync actions you have created.
 
@@ -38,6 +63,9 @@ Note that refreshing your shelves list will not result in you losing any sync ac
 You can multiple select shelves before clicking the edit button to configure all selected shelves to have the same actions.
 
 ### Setting your Goodreads Shelf Add or Sync Actions
+
+![Add to Shelf Options Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/configuration-shelf-add.png)
+![Shelf Sync Options Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/configuration-shelf-sync.png)
 
 Selecting a shelf in the configuration dialog and choosing **Edit Shelf Add Actions** or **Edit Sync Actions** will present a new dialog listing any actions that you wish to apply for books being added or synced from that shelf respectively.
 
@@ -87,6 +115,8 @@ To enable this functionality you must do three things:
 
 ### Adding Books to Shelves
 
+![Add To Shelf Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/add-to-shelf.png)
+
 When you select one or more books in calibre and choose the **Add to shelf...** menu option, the dialog that appears allows you to choose one or more Goodreads shelves to add your book to. You can filter the list of shelves to just those marked as Active according to how you enabled them on the **Configure plugin** dialog. You cannot select multiple exclusive shelves, because by their nature it is not possible for a book to appear on more than one exclusive shelf at once.
 
 A `Status` column displays whether each book you have selected is ready to be added to the shelf by virtue of being linked via a Goodreads Id (see more on Linking books to Goodreads below). Only books that have links can be added to a shelf when you click on the Add to Shelf button. If a book does not have a link, but does have an ISBN, the plugin will have attempted to link automatically for you.
@@ -98,6 +128,8 @@ For all books that are linked, once you click on the **Add to Shelf** button the
 Note that books that were not linked are effectively ignored – they are not uploaded to Goodreads, and any changes to rating/date read columns are discarded.
 
 ### Update Reading Progress
+
+![Reading Progress Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/reading-progress.png)
 
 This feature assumes you use a calibre custom column to store your reading progress for a book. That column could either be a % read or current page # for a book. When you choose the **Update reading progress...** menu option, you are presented with a dialog that allows you to automatically place the selected book(s) on either the `currently-reading` or `read` shelf based on your progress column.
 
@@ -111,9 +143,13 @@ Note that if you do not have your reading progress column configured correctly, 
 
 ### Syncing from Shelves
 
+![Choose Shelf Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/sync-from-choose.png)
+
 When you select the **Sync from shelf...** menu option, you will be presented with a list of one or more shelves to sync from. Note that for performance reasons you should limit your sync actions to the minimum shelves and shelf size possible – see the ‘Important note about bulk operations’ later in this document.
 
 Only shelves that have some kind of sync action specified can be synchronised from. So in the **Configure plugin...** dialog for this plugin, for each shelf you want to sync from you must have used the **Edit sync actions** option to either specify actions to be applied to calibre column(s), or have configured the rating and/or date read columns to be synced from.
+
+![Sync Shelf Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/sync-from-shelf.png)
 
 Once you have selected a shelf and clicked ok, you will be displayed a dialog showing all of the book(s) on those Goodreads shelve(s). There are additional columns showing the calibre book information from the linked books – see the Linking books section for further details. Note that if you have books on your Goodreads shelf that have no equivalent in calibre you have the option of creating an empty book via the right-click menu, to allow them to be synced.
 
@@ -157,6 +193,8 @@ Once a link is established either automatically or manually by yourself, you wil
 
 ### Adding a Goodreads identifier column
 
+![Link Goodreads Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/custom-column-id.png)
+
 If you want to add a display column in calibre for the Goodreads Id, do the following:
 - **Preferences -> Interface -> Add your own columns**
 - Click on `+` button then set at least the following
@@ -180,7 +218,13 @@ If that fails, you will still have the opportunity via the preview dialog with t
 
 ### Linking using **Link with Goodreads** menu
 
+![Link Goodreads Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/link-goodreads.png)
+
 Should you wish, you might choose to do this “linking” as a separate workflow activity, such as after adding a new book to calibre. Choose the Goodreads -> Link with Goodreads menu option, which will perform the same checks indicated above of matching ISBN then title/author. You can identify which books have a Goodreads id set by whether the menu option of Goodreads -> View linked book is enabled when you right-click on that book.
+
+![Link Editions Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/goodreads_sync/.docs/link-goodreads-editions.png)
+
+Note you also have the ability to **Switch Editions** to choose a specifc edition of this book that you would like to link to.
 
 ### Linking using **Sync from Shelf** menu
 
@@ -209,6 +253,7 @@ If you do have genuine reasons for wanting a lot of books on your shelf and addi
 - Goodreads have a limitation on the data they can expose via their search API. So when you choose a menu option to search for a Goodreads book to link to for a title/author search you will sometimes have no results coming back, yet the book will be found when you click on the button to search via the website.
 - Historically, Goodreads have had a bug in their API which prevents this plugin from reading the contents of a shelf if it contains some particular books. I have raised this as an issue on the Goodreads bug forums [here](http://www.goodreads.com/topic/show/496121-badly-formed-xml-in-response-from-list-xml) and their subsequent fix appears to be working. Any books which cause this error that are on your shelf will not appear for display with this plugin. This symptom can also happen if Goodreads happen to have their website down for maintenance.
 - If your title/author/isbn data in calibre is incorrect at the time you link, and you later correct it in calibre, you will still be linked to the “wrong” book in Goodreads. If this situation occurs, choose the **Goodreads -> Link to Goodreads** menu option to create a new link for the correct book once you have edited your metadata.
+- This plugin does not support per library configuration for custom columns used by this plugin. So if you have multiple libraries that you sync to goodreads with, they must use the same custom column names in each library.
 
 ## Donations
 
