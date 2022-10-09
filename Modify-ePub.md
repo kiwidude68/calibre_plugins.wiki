@@ -9,6 +9,19 @@ Performing a calibre conversion will force changes to your file that you have no
 
 This plugin can be seen as a companion to the **Quality Check** plugin which provides a number of menu options for detecting ePubs showing symptoms of issues which this plugin can resolve for you.
 
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/modify_epub/.docs/modify-epub.png)
+
+## Configuration
+
+Access the configuration dialog via:
+- Preferences -> Plugins -> User interface action -> Modify ePub -> Customize plugin
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/extract_isbn/.docs/configuration.png)
+
+| Option  | Description |
+| --------| ----------- |
+| Prompt to save ePubs | Check this option to be prompted before overwriting your ePub book file.<br>Uncheck to silently update in the background without a prompt. |
+
 ## Known Artifacts Modifications
 
 | Option | What it does | Quality Check |
