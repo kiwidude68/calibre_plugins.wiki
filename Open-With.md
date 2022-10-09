@@ -7,6 +7,22 @@ This plugin allows you to launch external applications for editing your books in
 
 Common uses are to allow editing a specific format of a book in an external editor (such as to edit an EPUB in Sigil), or to edit the cover of a book in an external graphics program to crop/resize it.
 
+## Main Features
+
+- Launch external applications for a particular format or cover of the selected book.
+- Easy to use configuration dialog accessed via right-click context menu or Preferences->Plugins
+- A number of predefined default applications (per platform) for you to choose from, plus the ability to edit/add your own.
+- Menu is fully customisable to change ordering, add submenus, keyboard shortcuts, images and command line arguments.
+- Import and export capability for backup or sharing with other users.
+- Help file web page available from the configuration dialog.
+
+## Configuration
+
+Access the configuration dialog via:
+- Preferences -> Plugins -> User interface action -> Open With -> Customize plugin
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/open_with/.docs/configuration.png)
+
 ## Customising the Menu
 
 Each row in the grid in the plugin configuration dialog represents a possible menu item to include in your menu. Depending on the operating system platform that you are running Calibre on you will see a different set of default applications included with the plugin for your convenience with default application installation paths.  Or you can add your own (or edit the existing ones) as required.
@@ -32,6 +48,8 @@ The buttons available perform the following functions:
 | Reset to Defaults | Can be used if you want to discard all your changes and return to the plugin default menu. You will be prompted to confirm this action before proceeding, as this will remove any custom menu items or other changes you have made to ordering, names etc. Should you change your mind after the change you can cancel all changes made in the configuration dialog when you exit.
 | Keyboard Shortcuts... | Launches the Calibre shortcuts dialog showing all of the available active menu items that you could apply a keyboard shortcut to along with their current settings.
 
+![Context Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/open_with/.docs/context-menu.png)
+
 In addition there is a context menu available within the grid, offering these options:
 | Context Menu Option | Description |
 | --------------------| ----------- |
@@ -54,6 +72,8 @@ Alternatively you can use the **Open images folder** context menu option availab
 It is quite probable you do not already have the required resource subfolder. If that is the case create the `\resources\images\Open With` subdirectory yourself.
 
 ## Adding Custom Menu Images
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/open_with/.docs/add-image.png)
 
 You have three choices for how you add custom `.png` images for your menu items. Of course you can manually source them and drop them into the images folder completely outside of Calibre.
 
