@@ -27,11 +27,11 @@ The **Metadata fields to download** section is common to all metadata download p
 
 ### Genre Mappings
 
-Goodreads can have a **lot** of genres associated with a book (these are derived from named shelves the book has been placed on). With this plugin (as of version 1.7.1) you have two options:
+Goodreads can have a **lot** of genres associated with a book (these are derived from named shelves the book has been placed on). With this plugin as of version 1.7.1 you have two options:
 1. Do not filter the genres list from Goodreads, applying all of them as tags to your calibre books.
     - The contents of the Goodreads Genre / Maps to Calibre Tag grid are completely ignored.
     - Remember to increase your `Max number of tags to download` setting on the Metadata Configuration dialog
-2. Selectively control which Goodreads genres are of interest and what calibre tag(s) they should apply to.
+2. (Default) Selectively control which Goodreads genres are of interest and what calibre tag(s) they should apply to.
     - Only genres which have a corresponding 'Maps to Calibre Tag' value will appear in your library.
     - You can map to multiple tags - e.g. a "Science Fiction Fantasy" genre can map to "Science Fiction, Fantasy" tag values.
 
