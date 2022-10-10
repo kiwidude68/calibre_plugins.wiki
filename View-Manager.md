@@ -30,8 +30,8 @@ This plugin allows you to easily switch between different views of your library.
 ## Configuration
 
 Access the configuration dialog via:
-- Preferences -> Plugins -> User interface action -> Resize Cover -> Customize plugin
-- Resize Cover -> Customize...
+- Preferences -> Plugins -> User interface action -> View Manager -> Customize plugin
+- View Manager -> Customize...
 
 ![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/view_manager/.docs/configuration.png)
 
