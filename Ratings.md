@@ -24,7 +24,7 @@ This limitation can be worked around by writing a UI plugin such as this, storin
 
 Access the configuration dialog via:
 - Preferences -> Plugins -> User interface action -> Ratings -> Customize plugin
-- Ratings  -> Customize...
+- Ratings -> Customize...
 
 ![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/ratings/.docs/configuration.png)
 
