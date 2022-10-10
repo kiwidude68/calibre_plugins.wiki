@@ -7,6 +7,8 @@ This plugin provides toolbar and keyboard shortcuts to moving forward and backwa
 
 The intention is to offer a similar experience to a web browser of allowing you to surf back and forth between your search results with **Alt+Left** / **Alt+Right** keys. Also very useful upon restarting Calibre to quickly restore your last search.
 
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/walk_search_history/.docs/menu.png)
+
 ## Main Features
 
 - Alt+Left Arrow to move back one search in your history
