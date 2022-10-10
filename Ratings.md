@@ -10,7 +10,7 @@ This limitation can be worked around by writing a UI plugin such as this, storin
 
 > Another way of working around this limitation is already now available in the **Goodreads** plugin, which is to download the additional data as fake identifiers and then bind custom columns to those identifiers for display. This actually provides a more convenient experience than using this plugin because the data is retrieved in "one pass" at the same time you retrieve other Goodreads metadata. The downside hwoever is that there is no such option in the Amazon plugin built-in to calibre.
 
-![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/quick_preferences/.docs/menu.png)
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/ratings/.docs/menu.png)
 
 ## Main Features
 
