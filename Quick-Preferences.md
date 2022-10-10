@@ -10,7 +10,7 @@ Some example common use cases:
 
 By default I have included two regex patterns - the default calibre one, and a second for handling titles in `author [- optional series #] - title` format.
 
-![Menu](https://github.com/kiwidude68/quick_preferences/raw/main/open_with/.docs/menu.png)
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/quick_preferences/.docs/menu.png)
 
 ## Main Features
 
@@ -29,7 +29,7 @@ Access the configuration dialog via:
 - Preferences -> Plugins -> User interface action -> Quick Preferences -> Customize plugin
 - Quick Preferences -> Customize...
 
-![Configuration Dialog](https://github.com/kiwidude68/quick_preferences/raw/main/open_with/.docs/configuration.png)
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/quick_preferences/.docs/configuration.png)
 
 | Option  | Description |
 | ------- | ----------- |
