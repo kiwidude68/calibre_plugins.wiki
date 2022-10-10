@@ -9,7 +9,15 @@ By default websites such as FantasticFiction, Amazon, Google and Wikipedia are a
 
 I mainly use this plugin to look for better quality metadata than that available from the default Calibre sources, however it is also useful to get detailed reviews, identify missing books in a series, accurate publication dates, find similar authors etc.
 
-## Customising the Menu
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/search_the_internet/.docs/menu.png)
+
+## Configuration
+
+Access the configuration dialog via:
+- Preferences -> Plugins -> User interface action -> Search The Internet -> Customize plugin
+- Search The Internet -> Customize...
+
+![Configuration Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/search_the_internet/.docs/configuration.png)
 
 Each row in the grid in the plugin configuration dialog represents a possible menu item to include in your menu. Included with the plugin are many websites for your convenience to select from, or you can add your own (or edit the existing ones) as required. 
 
@@ -63,6 +71,8 @@ Note that for all fields that their values are encoded for safely passing as par
 | {isbn} | The 13-digit ISBN number of the book. |
 
 ## Adding Custom Menu Images
+
+![Menu](https://github.com/kiwidude68/calibre_plugins/raw/main/search_the_internet/.docs/new-image.png)
 
 You have several choices for how you add custom .png images for your menu items.
 
