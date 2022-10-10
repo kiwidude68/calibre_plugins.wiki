@@ -31,7 +31,7 @@ Access the configuration dialog via:
 | --------| ----------- |
 | Default toolbar button action | If you have this plugin in your calibre main toolbar,<br>what should happen when you click on the image button.<br>**Previous search** - apply previous search<br>**Dropdown menu** - display plugin menu
 | Display last x searches | Optionally restrict how many searches to show in menu.<br>Does not impact how many are stored, which is always max 25.
-| Keep separate history per library | When switching calibre libraries share search history or not.<br>Checking this option will keep separate history.<br>Per libray history is lost when calibre is closed.
+| Keep separate history per library | When switching calibre libraries share search history or not.<br>Checking this option will keep separate history.<br>Per library history is lost when calibre is closed.
 
 ## Default Keyboard Shortcuts
 
