@@ -35,6 +35,14 @@ Access the configuration dialog via:
 | Goodreads Rating | Choose from dropdown list your calibre column to store the Goodreads rating in.
 | Goodreads Rating Count | Choose from dropdown list your calibre column to store the Goodreads rating count in.
 
+## Custom Columns
+
+Example custom columns for the Amazon fields are shown below.
+
+![Amazon Rating Column](https://github.com/kiwidude68/calibre_plugins/raw/main/ratings/.docs/amazon-rating-column.png)
+
+![Amazon Count Column](https://github.com/kiwidude68/calibre_plugins/raw/main/ratings/.docs/amazon-count-column.png)
+
 ## Donations
 
 If you enjoy my calibre plugins or extensions, please feel free to show your appreciation!
