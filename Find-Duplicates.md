@@ -57,7 +57,7 @@ Access the configuration dialog via either of:
 
 ## Find Book Duplicates
 
-This feature is used to find individual book duplicates within a single library based on a flexible range of criteria.
+This feature is used to find individual book duplicates within a single library based on a flexible range of criteria. It will also respect whatever virtual library you might have selected to search for results within.
 
 ![Find Book Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-duplicates.png)
 
@@ -133,7 +133,7 @@ To exit out of this mode (which will clear remaining duplicate search results), 
 
 ## Find Library Duplicates
 
-This feature is used to find book duplicates between your current library and another calibre library based on a flexible range of criteria. You should perform this operation from the library in which you wish to optionally remove any duplicates found.
+This feature is used to find book duplicates between your current library and another calibre library based on a flexible range of criteria. You should perform this operation from the library in which you wish to optionally remove any duplicates found. It will also respect whatever virtual library you might have selected to search for results within (as of v1.10.2).
 
 ![Find Library Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-duplicates.png)
 
@@ -149,7 +149,7 @@ In your current library, all of the books that were considered duplicates are di
 
 ## Find Metadata Variations
 
-This feature is used to find duplicates due to variations in your metadata such as _Authors_, _Series_, _Publisher_ or _Tags_. This allows you to make bulk changes to many books at once rather than having to work through many individual book duplicate group results.
+This feature is used to find duplicates due to variations in your metadata such as _Authors_, _Series_, _Publisher_ or _Tags_. This allows you to make bulk changes to many books at once rather than having to work through many individual book duplicate group results. It will also respect whatever virtual library you might have selected to search for results within (as of v1.10.1).
 
 > I would actually suggest doing an Authors metadata variations check as the first type of duplicates search you do. Because once you cleanup your author metadata variants you can "tighten" that restriction in the Find Books dialog which will reduce the number of false positives and results you have to deal with.
 
