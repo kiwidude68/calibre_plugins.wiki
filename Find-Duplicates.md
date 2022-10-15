@@ -142,6 +142,7 @@ The majority of the options are the same as for Find Book Duplicates dialog abov
 ### Library Duplicate Search Results
 
 When the search completes, you will be presented with a dialog like the following. Click **Show details** to see the details log output, which you can optionally save to a file.
+
 ![Find Library Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-output-1.png)
 
 In your current library, all of the books that were considered duplicates are displayed. You would simply delete any books in this list that you are happy with the matching result according to the log in your other library.
