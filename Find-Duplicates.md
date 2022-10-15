@@ -75,28 +75,28 @@ These are listed in order of how specific the match results will be. So an "Iden
 | Title Matching | Description |
 | -------------- | ----------- |
 | Identical | The most specific type of search, where the title must **exactly** match to be considered a duplicate. |
-| Similar | Removes common punctuation and prefixes from the title prior to comparing.<br>Uses the same matching logic as the calibre Automerge feature.<br>So for instance `A First Book's  Colour;` would simplify to `First Books Colour` for matching purposes.<br>Note this will not find any spelling variations or typos. |
+| Similar | Removes common punctuation and prefixes from the title prior to comparing.<br>Uses the same matching logic as the calibre Automerge feature.<br>e.g. `A First Book's  Colour;` would simplify to `First Books Colour` for matching purposes.<br>Note this will not find any spelling variations or typos. |
 | Soundex | Uses an algorithm to index book titles by how they sound. [Wikipedia](https://en.wikipedia.org/wiki/Soundex)<br>You can adjust how precise this algorithm is using the length.<br>The larger the number, the more variations it will generate.<br>Note that increasing this number will make comparisons slower and use more memory. |
-| Fuzzy | This is an aggressive algorithm that removes any words after `&`, `and`, `or` and `aka`.<br>So a title `Jason and the Argonauts` would simplify to `Jason` for title match purposes. |
+| Fuzzy | This is an aggressive algorithm that removes any words after `&`, `and`, `or` and `aka`.<br>e.g. a title `Jason and the Argonauts` would simplify to `Jason` for title match purposes. |
 | Ignore | Ignores the title metadata completely, so books will compare on Author name only. |
 
 ### Author Matching
 | Author Matching | Description |
 | --------------- | ----------- |
 | Identical | The most specific type of search, where the author name must **exactly** match to be considered a duplicate. |
-| Similar | Removes common punctuation, certain keywords like `jr`, author initials and ordering.<br>So `Smith Sr., John D.` would simplify to `Smith, John` and `John Smith` for matching purposes.<br>Note this will not find any spelling variations or typos. |
+| Similar | Removes common punctuation, certain keywords like `jr`, author initials and ordering.<br>e.g. `Smith Sr., John D.` would simplify to `Smith, John` and `John Smith` for matching purposes.<br>Note this will not find any spelling variations or typos. |
 | Soundex | Uses an algorithm to index book titles by how they sound. [Wikipedia](https://en.wikipedia.org/wiki/Soundex)<br>You can adjust how precise this algorithm is using the length.<br>The larger the number, the more variations it will generate.<br>Note that increasing this number will make comparisons slower and use more memory. |
-| Fuzzy | This algorithm attempts to find variants of authors by shortening to initials.<br>So `John Smith` would simplify to `JSmith` for author match purposes. |
+| Fuzzy | This algorithm attempts to find variants of authors by shortening to initials.<br>e.g. `John Smith` would simplify to `JSmith` for author match purposes. |
 | Ignore | Ignores the author metadata completely, so books will compare on title only. |
 
 ### Result Options
 | Option | Description |
 | ------ | ----------- |
-| Show all groups at once with highlighting<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Book Duplicates Search Results** below.
+| Show all groups at once with highlighting /<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Book Duplicates Search Results** below.
 | Highlight authors in the tag browser | For use if in **Title Matching** you chose the **Ignore** option. | Will show the authors for a match group in the tag browser tree.
 | Sort groups by number of duplicates | Optionally order the results so that groups with more duplicates appear first.
-| Include languages metadata when comparing titles | For use with non-english book titles.
-| When doing a Binary Compare, automatically remove duplicate formats | A convenience option for the issue mentioned above for Binary Compare.<br>There is no way to visually highlight for a book which format is the binary duplicate.<br>Checking this option will automatically delete all duplicate formats.<br>The remaining copy it keeps will be on your oldest book metadata row.<br>No other book metadata/formats are touched.<br>You will still have to merge/delete the remaining book metadata in the results.
+| Include languages metadata when<br>comparing titles | For use with non-english book titles.
+| When doing a Binary Compare,<BR>automatically remove duplicate formats | A convenience option for the issue mentioned above for Binary Compare.<br>There is no way to visually highlight for a book which format is the binary duplicate.<br>Checking this option will automatically delete all duplicate formats.<br>The remaining copy it keeps will be on your oldest book metadata row.<br>No other book metadata/formats are touched.<br>You will still have to merge/delete the remaining book metadata in the results.
 
 ### Book Duplicates Search Results
 
