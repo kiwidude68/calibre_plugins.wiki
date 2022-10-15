@@ -171,6 +171,36 @@ For each result you now have two options available:
     - Click on the Ignore button to remove it from the list of search results (no changes to your library).
     - Note: Currently the plugin does not support exemptions for metadata variations. So you will see the same results again in a future search.
 
+## Exemptions
+
+Creating an "exemption" for a particular book duplicate group ensures that you will never see such a result combination appear again in future. This can be useful when there are genuine reasons for such "not really a duplicate" conditions exist such as:
+- an author re-using the same title for another book in an unrelated series.
+- two different authors sharing the same name (or nearly the same such as with initials).
+
+You can view the underlying data for all books that have been exempted using **Find Duplicates -> Show all book duplicate exemptions**. This will display all the affected books in your library. To change an individual exemption, select a book and choose **Find Duplicates -> Manage exemptions for this book** which will present a dialog like the following:
+
+![Manage Exemptions Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/manage-exemptions.png)
+
+This is an example exemption where the author reused the same book title for a different series. If I wanted to remove this specific exemption then I would tick the Remove checkbox and click ok. It would now reappear in future "Identical Title, identical Author" searches for instance.
+
+## Troubleshooting
+
+### Slow searches
+
+There have been reports from some users who have very large amounts of exemptions that it can negatively impact the performance of Find Duplicates when performing searches. 
+
+> If you get this issue, then if possible could you zip up and send me your `metadata.db` for your library so I could attempt to replicate the problem and test any fixes for it. I don't need your underlying library book files - just the above database file. You can send it to me via PM in the MobileRead forums. I have not personally encountered the situation to be able to know whether any potential fix would improve it or not otherwise.
+
+One way to confirm whether this exemptions are the problem is to use **Find Duplicates -> Customize plugin... -> View library preferences...**. 
+
+![Library Preferences Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/library-preferences.png)
+
+You could copy the contents of the right hand side into a file and save it for later if you want to keep the exemptions. Then click on **Clear**, OK and restart calibre. Then try your search again. If it performs considerable faster (albeit with all the extra normally exempted results now included) then we would have a confirmation this is the issue (again at feed that info back on the forums if you can).
+
+### Unexpected library highlighting
+
+There can be situations like a calibre crash while you were viewing Find Duplicates book results which give you some "unexpected" behavior when you restart calibre. This is due to the library highlighting feature. You can find more details on how to fix it in this post [here](https://www.mobileread.com/forums/showthread.php?t=257585)
+
 ## Donations
 
 If you enjoy my calibre plugins or extensions, please feel free to show your appreciation!
