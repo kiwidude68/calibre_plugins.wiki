@@ -59,6 +59,77 @@ Access the configuration dialog via either of:
 
 ![Find Book Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-duplicates.png)
 
+This feature is used to find individual book duplicates within your library based on a flexible range of criteria.
+### Duplicate Search Type
+- **Title/Author** - Compares books using the title and/or author metadata in your library.
+    - You can more granularly define whether both or either of title and author are used in the comparison below.
+- **Binary Compare** - Compares book formats for binary identical files, ignoring all other book metadata.
+    - Can help find cases where the book metadata for one of those is incorrect or inconsistent.
+    - Note a limitation of the plugin is that it cannot tell you which format(s) are duplicates if a book has multiple.
+- **Identifier** - Compares books using the specified identifier.
+   - Can also help find cases where a book has either the wrong identifier/linked to the wrong book from metadata download.
+
+### Title Matching
+These are listed in order of how specific the match results will be. So an "Identical" title match will bring back far fewer duplicate results than a "Fuzzy" title match for instance. However that also means you will have less false positives in the results. I suggest you start with the most specific combinations, and only use Soundex or Fuzzy for some edge case situations to quickly scan the results.
+| Title Matching | Description |
+| -------------- | ----------- |
+| Identical | The most specific type of search, where the title must **exactly** match to be considered a duplicate. |
+| Similar | Removes common punctuation and prefixes from the title prior to comparing.<br>Uses the same matching logic as the calibre Automerge feature.<br>So for instance `A First Book's  Colour;` would simplify to `First Books Colour` for matching purposes.<br>Note this will not find any spelling variations or typos. |
+| Soundex | Uses an algorithm to index book titles by how they sound. [Wikipedia](https://en.wikipedia.org/wiki/Soundex)<br>You can adjust how precise this algorithm is using the length.<br>The larger the number, the more variations it will generate.<br>Note that increasing this number will make comparisons slower and use more memory. |
+| Fuzzy | This is an aggressive algorithm that removes any words after `&`, `and`, `or` and `aka`.<br>So a title `Jason and the Argonauts` would simplify to `Jason` for title match purposes. |
+| Ignore | Ignores the title metadata completely, so books will compare on Author name only. |
+
+### Author Matching
+| Author Matching | Description |
+| --------------- | ----------- |
+| Identical | The most specific type of search, where the author name must **exactly** match to be considered a duplicate. |
+| Similar | Removes common punctuation, certain keywords like `jr`, author initials and ordering.<br>So `Smith Sr., John D.` would simplify to `Smith, John` and `John Smith` for matching purposes.<br>Note this will not find any spelling variations or typos. |
+| Soundex | Uses an algorithm to index book titles by how they sound. [Wikipedia](https://en.wikipedia.org/wiki/Soundex)<br>You can adjust how precise this algorithm is using the length.<br>The larger the number, the more variations it will generate.<br>Note that increasing this number will make comparisons slower and use more memory. |
+| Fuzzy | This algorithm attempts to find variants of authors by shortening to initials.<br>So `John Smith` would simplify to `JSmith` for author match purposes. |
+| Ignore | Ignores the author metadata completely, so books will compare on title only. |
+
+### Result Options
+| Option | Description |
+| ------ | ----------- |
+| Show all groups at once with highlighting<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Managing Book Duplicates** below.
+| Highlight authors in the tag browser | For use if in **Title Matching** you chose the **Ignore** option. | Will show the authors for a match group in the tag browser tree.
+| Sort groups by number of duplicates | Optionally order the results so that groups with more duplicates appear first.
+| Include languages metadata when comparing titles | For use with non-english book titles.
+| When doing a Binary Compare, automatically remove duplicate formats | A convenience option for the issue mentioned above for Binary Compare.<br>There is no way to visually highlight for a book which format is the binary duplicate.<br>Checking this option will automatically delete all duplicate formats.<br>The remaining copy it keeps will be on your oldest book metadata row.<br>No other book metadata/formats are touched.<br>You will still have to merge/delete the remaining book metadata in the results.
+
+### Managing Book Duplicates
+
+After clicking OK on the Find Duplicates dialog and your search has completed, the results are presented to you. Results are divided into _groups_, in the example below it is with the **Show all groups at once with highlighting** enabled. The first group is highlighted automatically, here we have two author variations for the same book.
+
+![Find Duplicates Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-duplicates-output-1.png)
+
+Several important things to note here:
+- You have had a virtual library applied using a special search of `marked:duplicates`. 
+- The `marked:duplicate_group_0001` search is what is allowing the plugin to highlight the first _group_ of results.
+- While working through these duplicate results it effectively prevents you from doing other searches across your library.
+
+Now is the opportunity for you to work through the book duplicate results output, doing one highlighted group at a time. You would most likely do one of the following actions:
+- Hit the delete key on a book row you are happy to immediately remove, or
+- Merge two book rows together to combine metadata/formats, or
+- If this is a false positive result, you can choose **Find Duplicates -> Mark current group as exempt**. This will prevent that same combination being displayed to you the next time you do a duplicates search.
+
+To navigate to the **next** duplicate result group:
+- Left click on the Find Duplicates button in your toolbar, or
+- Click on **Find Duplicates -> Next result**, or
+- Mark the group as exempt.
+
+To navigate to the **previous** duplicate result group:
+- Ctrl + Left click on the Find Duplicates button in your toolbar, or
+- Shift + Left click on the Find Duplicates button in your toolbar, or
+- Click on **Find Duplicates -> Previous result**
+
+### Existing Book Duplicates results
+
+To exit out of this mode (which will clear remaining duplicate search results), you can do one of:
+- Hitting the `Esc` key
+- Clicking the Clear Search button
+- Click on **Find Duplicates -> Clear search results**
+
 ## Find Library Duplicates
 
 ![Find Library Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-duplicates.png)
