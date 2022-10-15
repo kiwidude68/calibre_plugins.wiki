@@ -95,7 +95,7 @@ These are listed in order of how specific the match results will be. So an "Iden
 | Show all groups at once with highlighting /<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Book Duplicates Search Results** below.
 | Highlight authors in the tag browser | For use if in **Title Matching** you chose the **Ignore** option. | Will show the authors for a match group in the tag browser tree.
 | Sort groups by number of duplicates | Optionally order the results so that groups with more duplicates appear first.
-| Include languages metadata when<br>comparing titles | For use with non-english book titles.
+| Include languages metadata when<br>comparing titles | Some users may have the same book title but different Languages metadata.<br>Check this option to prevent these from showing as a duplicate.
 | When doing a Binary Compare,<BR>automatically remove duplicate formats | A convenience option for the issue mentioned above for Binary Compare.<br>There is no way to visually highlight for a book which format is the binary duplicate.<br>Checking this option will automatically delete all duplicate formats.<br>The remaining copy it keeps will be on your oldest book metadata row.<br>No other book metadata/formats are touched.<br>You will still have to merge/delete the remaining book metadata in the results.
 
 ### Book Duplicates Search Results
