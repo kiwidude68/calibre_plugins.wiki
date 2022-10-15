@@ -57,9 +57,10 @@ Access the configuration dialog via either of:
 
 ## Find Book Duplicates
 
+This feature is used to find individual book duplicates within a single library based on a flexible range of criteria.
+
 ![Find Book Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-duplicates.png)
 
-This feature is used to find individual book duplicates within your library based on a flexible range of criteria.
 ### Duplicate Search Type
 - **Title/Author** - Compares books using the title and/or author metadata in your library.
     - You can more granularly define whether both or either of title and author are used in the comparison below.
@@ -91,17 +92,17 @@ These are listed in order of how specific the match results will be. So an "Iden
 ### Result Options
 | Option | Description |
 | ------ | ----------- |
-| Show all groups at once with highlighting<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Managing Book Duplicates** below.
+| Show all groups at once with highlighting<br>Show one group at a time | The results of a book duplicate search are displayed in calibre.<br>Most users may prefer to see all results at once.<br>For more information see **Book Duplicates Search Results** below.
 | Highlight authors in the tag browser | For use if in **Title Matching** you chose the **Ignore** option. | Will show the authors for a match group in the tag browser tree.
 | Sort groups by number of duplicates | Optionally order the results so that groups with more duplicates appear first.
 | Include languages metadata when comparing titles | For use with non-english book titles.
 | When doing a Binary Compare, automatically remove duplicate formats | A convenience option for the issue mentioned above for Binary Compare.<br>There is no way to visually highlight for a book which format is the binary duplicate.<br>Checking this option will automatically delete all duplicate formats.<br>The remaining copy it keeps will be on your oldest book metadata row.<br>No other book metadata/formats are touched.<br>You will still have to merge/delete the remaining book metadata in the results.
 
-### Managing Book Duplicates
+### Book Duplicates Search Results
 
-After clicking OK on the Find Duplicates dialog and your search has completed, the results are presented to you. Results are divided into _groups_, in the example below it is with the **Show all groups at once with highlighting** enabled. The first group is highlighted automatically, here we have two author variations for the same book.
+After your search has completed, the results are presented to you. Results are divided into _groups_, in the example below it is with the **Show all groups at once with highlighting** enabled. The first group is highlighted automatically, here we have two author variations for the same book.
 
-![Find Duplicates Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-duplicates-output-1.png)
+![Find Duplicates Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-book-output-1.png)
 
 Several important things to note here:
 - You have had a virtual library applied using a special search of `marked:duplicates`. 
@@ -132,11 +133,42 @@ To exit out of this mode (which will clear remaining duplicate search results), 
 
 ## Find Library Duplicates
 
+This feature is used to find book duplicates between your current library and another calibre library based on a flexible range of criteria. You should perform this operation from the library in which you wish to optionally remove any duplicates found.
+
 ![Find Library Duplicates Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-duplicates.png)
+
+The majority of the options are the same as for Find Book Duplicates dialog above. Though you will most likely want to stick to a very tightly controlled scope of duplicate comparison options like Identical/Similar.
+
+### Library Duplicate Search Results
+
+When the search completes, you will be presented with a dialog like the following. Click **Show details** to see the details log output, which you can optionally save to a file.
+![Find Library Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-output-1.png)
+
+In your current library, all of the books that were considered duplicates are displayed. You would simply delete any books in this list that you are happy with the matching result according to the log in your other library.
 
 ## Find Metadata Variations
 
+This feature is used to find duplicates due to variations in your metadata such as _Authors_, _Series_, _Publisher_ or _Tags_. This allows you to make bulk changes to many books at once rather than having to work through many individual book duplicate group results.
+
+> I would actually suggest doing an Authors metadata variations check as the first type of duplicates search you do. Because once you cleanup your author metadata variants you can "tighten" that restriction in the Find Books dialog which will reduce the number of false positives and results you have to deal with.
+
 ![Find Metadata Variations Dialog](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-metadata-variations.png)
+
+The options in this dialog are similar to those described for the Find Book Duplicates dialog above.
+
+### Metadata Variations Search Results
+
+After you click Search you will be presented with the list of results. As you click on each item in the list on the left, the right-hand side will show you all the "variations" that were found for that particular row.
+
+You can optionally also display the matching books for that (Author in the above example) by checking the **Show matching books** option. This will display all books for both the selected item and the variations selected in the right side. However if you deselect one or more of those variations your calibre search will update appropriately to remove that from the query.
+
+For each result you now have two options available:
+- If you think all books should have this item changed to a new name:
+    - Specify your required new name is in the **Rename to:** dropdown
+    - Click on the **Rename** button to apply to all the matching book metadata in your library.
+- If you are happy that this variation is not one you want to make a change for:
+    - Click on the Ignore button to remove it from the list of search results (no changes to your library).
+    - Note: Currently the plugin does not support exemptions for metadata variations. So you will see the same results again in a future search.
 
 ## Donations
 
