@@ -139,13 +139,15 @@ This feature is used to find book duplicates between your current library and an
 
 The majority of the options are the same as for Find Book Duplicates dialog above. Though you will most likely want to stick to a very tightly controlled scope of duplicate comparison options like Identical/Similar.
 
+- **Display duplicate books when search completes** - Enabled by default, any duplicates found will be displayed in a virtual library of results for your to browse. Alrenatively if you just want the log file of results without changing what is displayed in calibre then uncheck this option.
+
 ### Library Duplicate Search Results
 
 When the search completes, you will be presented with a dialog like the following. Click **Show details** to see the details log output, which you can optionally save to a file.
 
 ![Find Library Output](https://github.com/kiwidude68/calibre_plugins/raw/main/find_duplicates/.docs/find-library-output-1.png)
 
-In your current library, all of the books that were considered duplicates are displayed. You would simply delete any books in this list that you are happy with the matching result according to the log in your other library.
+In your current library, all of the books that were considered duplicates are displayed if you enabled the display option above. You could simply delete any books in this list that you are happy with the matching result according to the log in your other library.
 
 ## Find Metadata Variations
 
