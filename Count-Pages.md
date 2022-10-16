@@ -119,7 +119,7 @@ Here are some examples for you depending on which features of this plugin you us
 
 You can enable sending your custom page count column to your Kindle.
 - Go to **Preferences -> Plugins -> Device Interface plugins -> Kindle 2/3/4/Touch Device Interface**
-- Click Customise plugin.
+- Click **Customise plugin.**
 - Type the name of your custom column in the textbox.
 
 ## Donations
