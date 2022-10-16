@@ -94,6 +94,12 @@ Access the configuration dialog via:
 | Update metadata | Updates the ePub metadata in the manifest (such as title, description, authors etc). In some limited circumstances it will also update the cover as well, however you should instead also check the **Insert or replace cover** option for a more reliable cover replacement option.<br><br>_Use this option to update the title/author/description internal metadata for your ePub to get it "up to date" for use in the calibre ebook viewer._ | 
 | Remove non dc: metadata elements | Applications like calibre and Sigil will insert metadata elements of their own in the manifest `opf` file that have no relevance to the ePub and are either informational or only for use by that tool. The **Update metadata** option above will insert such elements. These elements do no harm, but if you are publishing your ePub via other websites, you may want such evidence of editing removed first.<br><br>_Use this option to remove any elements from the manifest xml that start with the `dc:` namespace for a clean ePub._ | Check non dc: metadata
 
+## Running from Command Line
+
+It is possible to run most of the functions of this plugin from the command line using a python script that is bundled inside the zip file. This allows users to use a feature such as smarten punctuation against an ePub without having to add it to the calibre GUI. Note that the command line script still requires that calibre and the Modify ePub plugin are installed as per usual - it just avoids requiring the books to be added to calibre and interactive gui clicks.
+
+To make use of the command line script, open the zip file into the `commandline` subfolder and extract the `me.py` file along with the `README.md` and follow the instructions within.
+
 ## Donations
 
 If you enjoy my calibre plugins or extensions, please feel free to show your appreciation!
