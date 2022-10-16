@@ -81,6 +81,46 @@ Access the configuration dialog via either of:
 | Use Preferred Output Format if available | Use the calibre preference to determine which preferred book format to scan.
 | Prompt to save counts | Whether to display a prompt to user after retrieving statistics in background.
 
+## Custom Columns
+
+- **Preferences -> Interface -> Add your own columns**
+- Click on `+` button
+
+Here are some examples for you depending on which features of this plugin you use:
+
+### Pages Custom Column
+
+| Field | Value | Comments |
+| ----- | ----- | -------- |
+| Lookup name: | pages | Suggested value only, you can customise
+| Column heading: | Pages | Suggested value only, you can customise
+| Column type: | `Integers` | Mandatory
+| Formatting: | `{0:,d}` | Mandatory
+
+### Words Custom Column
+
+| Field | Value | Comments |
+| ----- | ----- | -------- |
+| Lookup name: | words | Suggested value only, you can customise
+| Column heading: | Words | Suggested value only, you can customise
+| Column type: | `Integers` | Mandatory
+| Formatting: | `{0:,d}` | Mandatory
+
+### Gunning Fog Custom Column
+
+| Field | Value | Comments |
+| ----- | ----- | -------- |
+| Lookup name: | gfog | Suggested value only, you can customise
+| Column heading: | Gunning Fog | Suggested value only, you can customise
+| Column type: | `Floating point numbers` | Mandatory
+| Formatting: | `{0:.1f}` | Mandatory
+
+### Sending a custom count to a Kindle
+
+You can enable sending your custom page count column to your Kindle.
+- Go to **Preferences -> Plugins -> Device Interface plugins -> Kindle 2/3/4/Touch Device Interface**
+- Click Customise plugin.
+- Type the name of your custom column in the textbox.
 
 ## Donations
 
