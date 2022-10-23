@@ -67,7 +67,7 @@ You can download the rating count/votes into the identifiers for a book using th
 | Field | Value | Comments |
 | ----- | ----- | -------- |
 | Lookup name: | grrating | Suggested value only, you can customise.<br>It must be unique in your library!
-| Column heading: | GR | Suggested value only, you can customise
+| Column heading: | GR | Suggested value only, you can customise.<br>It must be unique in your library!
 | Column type: | `Column built from other columns` | Mandatory
 | Template: | `{identifiers:select(grrating)}` | Mandatory
 | Sort/search column by | `Number` | Mandatory
@@ -82,7 +82,7 @@ You can download the rating count/votes into the identifiers for a book using th
 | Field | Value | Comments |
 | ----- | ----- | -------- |
 | Lookup name: | grvotes | Suggested value only, you can customise.<br>It must be unique in your library!
-| Column heading: | GR # | Suggested value only, you can customise.
+| Column heading: | GR # | Suggested value only, you can customise.<br>It must be unique in your library!
 | Column type: | `Column built from other columns` | Mandatory
 | Template: | `{identifiers:select(grvotes)}` | Mandatory
 | Sort/search column by | `Number` | Mandatory
