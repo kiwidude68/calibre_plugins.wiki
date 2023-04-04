@@ -103,6 +103,10 @@ Menu items are persisted into a `Search The Internet.json` file located within t
 
 You may also chose to use the **Export...** right click feature to save your settings in a .zip file that can be re-imported at any time.
 
+## Resetting Your Settings
+
+If you want to go back to the original menu items provided by the plugin (and lose any custom changes you may have made), simply delete the `Search The Internet.json` file located within the calibre configuration directory for plugins (see above). Then close and reopen calibre - it will get recreated from whatever the latest defaults are included with the plugin.
+
 ## Known Issues
 
 - Calibre decides on startup whether to scan the `resources\images` folder for custom images only if that folder exists at that time. The very first time you add a custom image using this plugin it will create this directory for you if it does not exist. However in that one scenario you will need to restart Calibre before any custom images you add will be displayed within Calibre. If the directory already exists when Calibre starts, then any new images you add will be displayed immediately. This limitation is by design for performance reasons.
