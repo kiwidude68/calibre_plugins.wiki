@@ -4,14 +4,14 @@
 ## Introduction
 This plugin was requested on the Plugin Ideas sticky thread, and allows retrieving book metadata from the [fictiondb.com](https://www.fictiondb.com/) website.
 
-This website can have good descriptions for books and often excellent potential tags data with a range of genre, sub-genre, time period and tags information that can be optionally retrieved into your tags column (configure in the preferences for this plugin).
+This website can have good descriptions for books and often excellent potential tags data with a range of genre, sub-genre and themes information that can be optionally retrieved into your tags column (configure in the preferences for this plugin).
 
 Note also that while the website supports multiple types of series (not only an author series but also multi-author and publisher series), this plugin will only retrieve for author series, and only if an order has been defined. This is due to the limitations of the calibre series column. 
 
 ## Main Features
 
 - Can retrieve title, author, comments, series, publisher, publication date, rating, tags and (small!) cover
-- Configure which of the genres, sub-genres, themes, time period and tags sections you want retrieved into your calibre `tags` column.
+- Configure which of the genres, sub-genres and themes sections you want retrieved into your calibre tags column.
 - Also retrieves a FictionDB id, which can be used to directly jump to the page for a specific book from the book details pane (like Goodreads/ISBN etc).
 
 ## Configuration
@@ -29,9 +29,8 @@ The following options relate to sections visible on a FictionDB page for a book.
 | Option  |Description |
 | ------| ----------- |
 | Include 'Genres' in the Tags column | If checked, adds Genre values as tags in calibre.
-| Include 'Classification' in the Tags column | If checked, adds Classification values as tags in calibre.
-| Include 'Time Period' in the Tags column | If checked, adds Time Period values as tags in calibre.
-| Include 'Age Level' in the Tags column | If checked, adds Age Level values as tags in calibre.
+| Include 'Sub-Genres' in the Tags column | If checked, adds Sub-Genres values as tags in calibre.
+| Include 'Themes' in the Tags column | If checked, adds Themes values as tags in calibre.
 
 ## Donations
 
