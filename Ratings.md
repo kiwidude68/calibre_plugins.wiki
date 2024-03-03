@@ -51,7 +51,7 @@ If you enjoy my calibre plugins or extensions, please feel free to show your app
 
 [paypal.me/kiwicalibre][donate-url]
 
-[donate-url]: https://www.paypalme/kiwicalibre
+[donate-url]: https://www.paypal.me/kiwicalibre
 
 [changelog-image]: https://img.shields.io/badge/History-CHANGELOG-blue.svg
 [changelog-url]: https://github.com/kiwidude68/calibre_plugins/blob/main/ratings/CHANGELOG.md
