@@ -122,7 +122,7 @@ If you enjoy my calibre plugins or extensions, please feel free to show your app
 
 [paypal.me/kiwicalibre][donate-url]
 
-[donate-url]: https://www.paypalme/kiwicalibre
+[donate-url]: https://www.paypal.me/kiwicalibre
 
 [kindle-collections-url]: https://www.mobileread.com/forums/showthread.php?t=118635
 
