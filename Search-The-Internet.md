@@ -69,6 +69,7 @@ Note that for all fields that their values are encoded for safely passing as par
 | {title} | The title of the book. |
 | {publisher} | The publisher of the book |
 | {isbn} | The 13-digit ISBN number of the book. |
+| {#customfield} | Content of some custom column called 'customfield'. |
 
 ## Adding Custom Menu Images
 
