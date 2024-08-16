@@ -66,7 +66,7 @@ This plugin is intended to help you identify covers or book metadata that may ne
 - Find books with titles that have possible series info like hyphens/numerics
 - Find books with titles that do not appear to be a valid title case
 - Search for books missing metadata, such as titles, authors, isbn, pubdate, publisher, tags, rating, comments, languages, cover or formats.
-- Change the search scope to either search your entire library (respecting search restrictions) or only your selected book(s).
+- Change the search scope to either search your entire library (respecting search restrictions) or only your selected book(s). (Does not apply to items on the Missing checks menu, use a virtual library first if you want to search only a subset).
 - Swap author names for the selected book(s) between FN LN and LN, FN order or vice versa
 - Fix author initials for selected books to your preferred naming format
 - Rename author names for selected books to replace non-ascii characters
