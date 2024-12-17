@@ -30,7 +30,7 @@ The following table details each column in the grid. You can double-click any ce
 | Submenu | An optional sub-menu name to display this menu item within. If you have many menu items you may find it more manageable to group them within sub-menus. So for instance typing `Amazon` into this column for all the Amazon rows in the grid will ensure they are displayed within an `Amazon` sub-menu when the "Search the Internet" menu is expanded. 
 | Open Group | You may like to open multiple website links at once automatically with a single click. If this is the case, tick this checkbox for each row in the menu that you would like to include in this special group. If one or more menu items have this ticked then a special **Open Group** menu item will appear near the bottom of the "Search the Internet" menu. Note that if no active menu items have this option ticked, the "Open Group" option does not appear.
 | Image | The filename of an image icon to display next to your menu item, leave blank for no image. Images for the supplied menu items are included in the plugin zip file. To add your own image files, choose the **Add New Image...** menu item within the combobox.
-| URL | The web URL address of the website to launch. Uses the Calibre template language for tokens – examples are `{author}`, `{title}`, `{publisher}` and `{isbn}`. These will be substituted from the selected books when you click the menu item. You can also do more complex formulas such as `{author:re(\+, )}` to pass the author name separated by spaces instead of `+` signs.
+| URL | The web URL address of the website to launch. Uses the Calibre template language for tokens – examples are `{author}`, `{title}`, `{publisher}` and `{isbn}`. These will be substituted from the selected books when you click the menu item. You can also do more complex formulas such as `{author:re(\+, )}` to pass the author name separated by spaces instead of `+` signs in POST requests if needed.
 | Encoding | The encoding to use when translating title and author names stored in Calibre into a format for passing to the website. Of particular importance to users with foreign language titled books. The default of `utf-8` should be sufficient for most websites, however `latin-1` is required for Amazon sites at least.
 | Method | Whether to use HTTP `GET` (default) or `POST` to submit the search. For any website that you can query by pasting the url into the browser, you can leave at the default of `GET`. For some websites (see FictionDB) the data must be submitted from a hidden form via `POST`. Specify your name/value pairs in your url exactly the same as you would for a querystring.
 
@@ -61,7 +61,7 @@ The final option on this screen allows you to specify a keyboard shortcut for th
 
 The following tokens are examples of those supported for substitution at run-time using data from the selected book. Most should be self explanatory. Note that as of version 1.5 this plugin uses the Calibre template language so more complex formulas or other metadata fields are possible.
 
-Note that for all fields that their values are encoded for safely passing as part of a URL, such as replacing spaces with + signs. So if you apply a formula it will be with the encoded version of the value.
+Note that for all fields that their values are encoded for safely passing as part of a URL, such as replacing spaces with + signs for GET requests. So if you apply a formula it will be with the encoded version of the value.
 
 | Token | Description |
 | ----- | ----------- |
