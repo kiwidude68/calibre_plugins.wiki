@@ -122,11 +122,11 @@ You can enable sending your custom page count column to your Kindle.
 - Click **Customise plugin.**
 - Type the name of your custom column in the textbox.
 
-## Displaying in the Book Details panel
+## Book Details panel display
 
 In calibre 9.x it introduced its own page count feature which is by default turned on to be displayed in the Book Details panel on the right side. This has led to angst from some plugin users over (a) why the page counts differ and (b) how they get rid of the calibre count as it confuses them.
 
-Go to `Preferences` -> `Look & Feel` -> `Book Details` - there you can untick the built-in calibre Pages column so it is not displayed.
+Go to `Preferences` -> `Look & Feel` -> `Book Details` - there you can untick the built-in calibre Pages column so it is not displayed. If you choose you can add any of the custom columns you are calculating with this plugin in its place.
 
 As to why the counts differ - simply it is because calibre is using a different algorithm. As has been stated numerous times there is no "one true value" for page counts. It is a completely nonsensical statistic to track in isolation - other than for comparing relative sizes of books provided they have all been calculated with the same algorithm.
 
